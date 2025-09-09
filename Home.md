@@ -8,6 +8,6 @@
 - Lorena Goez Ruiz
 
 # Contenido
-- [Entregable](url)
+- [Entregable](https://github.com/jotaPe-dv/CABA-pro/wiki/Entregable)
 - [Guía de Estilo de Programación](url)
 - [Documentación técnica](url)

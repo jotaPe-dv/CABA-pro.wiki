@@ -10,4 +10,4 @@
 # Contenido
 - [Entregable](https://github.com/jotaPe-dv/CABA-pro/wiki/Entregable)
 - [Guía de Estilo de Programación](https://github.com/jotaPe-dv/CABA-pro/wiki/Gu%C3%ADa-de-Estilo-de-Programaci%C3%B3n)
-- [Documentación técnica](url)
+- [Documentación técnica](https://github.com/jotaPe-dv/CABA-pro/wiki/Documentaci%C3%B3n-T%C3%A9cnica)

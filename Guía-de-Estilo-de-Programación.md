@@ -28,7 +28,7 @@
 
 # Buenas Prácticas
 * Separación de responsabilidades: controladores, servicios, repositorios y modelos.
-* Uso de DTOs implícito en los controladores REST (aunque no se ven DTOs explícitos).
+* Uso de DTOs implícito en los controladores REST.
 * Validaciones mínimas en frontend y backend.
 * Uso de enums para estados ([EstadoLiquidacion](vscode-file://vscode-app/c:/Users/lgrgo/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/code/electron-browser/workbench/workbench.html), [EstadoAsignacion](vscode-file://vscode-app/c:/Users/lgrgo/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/code/electron-browser/workbench/workbench.html)).
 
